@@ -138,6 +138,7 @@
   "ironfarm.overlay.gossip_yes": "具备闲聊基础",
   "ironfarm.overlay.gossip_no": "不具备闲聊基础",
   "ironfarm.key.category": "刷铁机设计轮椅",
+  "key.category.ironfarm.main": "刷铁机设计轮椅",
   "ironfarm.key.open_settings": "打开设置",
   "ironfarm.key.open_stats": "打开统计",
   "ironfarm.msg.settings_opened": "已打开设置",

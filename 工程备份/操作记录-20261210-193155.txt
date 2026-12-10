@@ -1,0 +1,10 @@
+备份时间: 20261210-193155
+备份文件: 备份-20261210-193155-修快捷键分类翻译前-源码.zip
+
+即将进行的操作:
+1. 修复快捷键设置页分类名显示原始键 key.category.ironfarm.main 的问题。
+   26.x 的 KeyMapping.Category.label() = translatable(id.toLanguageKey("key.category"))，
+   实际键是 key.category.ironfarm.main，而语言文件里只有 ironfarm.key.category。
+2. 在 en_us.lang / zh_cn.lang 补 key.category.ironfarm.main（保留旧键给 1.21.1 用）。
+3. 重新构建 26.4 两模块并投放 mods。
+

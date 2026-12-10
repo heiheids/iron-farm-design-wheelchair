@@ -138,6 +138,7 @@
   "ironfarm.overlay.gossip_yes": "Gossip baseline ready",
   "ironfarm.overlay.gossip_no": "Gossip baseline missing",
   "ironfarm.key.category": "Iron Farm Design Wheelchair",
+  "key.category.ironfarm.main": "Iron Farm Design Wheelchair",
   "ironfarm.key.open_settings": "Open settings",
   "ironfarm.key.open_stats": "Open statistics",
   "ironfarm.msg.settings_opened": "Settings opened",
