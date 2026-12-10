@@ -34,3 +34,7 @@ out.txt
 .vscode/
 Thumbs.db
 desktop.ini
+
+# 开发期 runClient 沙盒（含日志、options.txt、本机绝对路径与缓存的 jar）
+run/
+*/run/

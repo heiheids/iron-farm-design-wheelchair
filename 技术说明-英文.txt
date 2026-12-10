@@ -1,6 +1,6 @@
 Iron Farm Design Wheelchair - Technical Notes
 ================================================================
-Version: 0.1.0
+Version: 0.53.1
 Author: Heishan Dashu  https://space.bilibili.com/19428259
 ================================================================
 
@@ -24,7 +24,7 @@ Why the engine is isolated (the single most important decision here):
   2. Cross-loader. Fabric and NeoForge share one evaluation
      implementation, so the two builds can never disagree.
 
-  3. Cross-version. Every 1.21 - 26.3 parameter lives in VersionProfile,
+  3. Cross-version. Every 1.21 - 26.4 parameter lives in VersionProfile,
      so evaluation code never changes.
 
 The cost is interface indirection (BlockQuery / SightQuery) and one extra
@@ -149,7 +149,7 @@ engine/src/main/java/com/heishandashu/ironfarm/engine/
 4. RULE REFERENCE
 ----------------------------------------------------------------
 
-All from the Minecraft Wiki; identical for 1.21 through 26.3.
+All from the Minecraft Wiki; identical for 1.21 through 26.4.
 
 | Condition     | Parameter                     | Code                            |
 |---------------|-------------------------------|---------------------------------|

@@ -1,0 +1,10 @@
+备份时间: 20261210-171439
+备份文件: 备份-20261210-171439-升级Gradle98与Loom前-源码.zip
+
+即将进行的操作:
+1. 已新增 fabric-26.4 / neoforge-26.4 模块并加入 26.4 构建坐标。
+2. Loom 1.18.4 解析 26.4 的 LWJGL 版本号 (3.4.3-mojang-2.15.0) 抛 NumberFormatException。
+3. 拟将 Gradle wrapper 从 9.7.1 升级到 9.8.1，
+   并把 fabric-26.4 的 Loom 提到 1.19.7（该版本要求 Gradle >= 9.8）。
+4. 随后编译 fabric-26.4，再处理 neoforge-26.4。
+

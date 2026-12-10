@@ -1,6 +1,6 @@
 Iron Farm Design Wheelchair - User Guide (English)
 ================================================================
-Version: 0.10.0
+Version: 0.53.1
 Author: Heishan Dashu
 Homepage: https://space.bilibili.com/19428259
 ================================================================
@@ -228,6 +228,8 @@ This zip contains four jars. Install ONLY ONE, matching your game:
   ironfarm-neoforge-1.21.1-0.31.0.jar   1.21.1      NeoForge
   ironfarm-fabric-26.3-0.31.0.jar       26.3        Fabric
   ironfarm-neoforge-26.3-0.31.0.jar     26.3        NeoForge
+  ironfarm-fabric-26.4-0.53.1.jar       26.4        Fabric
+  ironfarm-neoforge-26.4-0.53.1.jar     26.4        NeoForge
 
   Wrong loader  -> the game ignores it (log says mod not found)
   Two of them   -> "Duplicate mod id: ironfarm", the game will not start

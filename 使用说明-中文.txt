@@ -1,6 +1,6 @@
-﻿刷铁机设计轮椅 —— 使用说明（中文）
+刷铁机设计轮椅 —— 使用说明（中文）
 ================================================================
-版本：0.10.0
+版本：0.53.1
 作者：黑山大叔
 主页：https://space.bilibili.com/19428259
 ================================================================
@@ -230,6 +230,8 @@ A: 不会了（0.10.0 起）。每 30 秒自动保存，打开统计页时也会
   ironfarm-neoforge-1.21.1-0.31.0.jar   1.21.1      NeoForge
   ironfarm-fabric-26.3-0.31.0.jar       26.3        Fabric
   ironfarm-neoforge-26.3-0.31.0.jar     26.3        NeoForge
+  ironfarm-fabric-26.4-0.53.1.jar       26.4        Fabric
+  ironfarm-neoforge-26.4-0.53.1.jar     26.4        NeoForge
 
   放错加载器 → 游戏不加载（启动日志会提示找不到 mod）
   放两个同版本 → 报 "Duplicate mod id: ironfarm"，游戏起不来

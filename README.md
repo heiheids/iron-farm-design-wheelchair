@@ -52,6 +52,7 @@
 |---|---|---|
 | 1.21.1 | ✅ | ✅ |
 | 26.3 | ✅ | ✅ |
+| 26.4 | ✅ | ✅ |
 
 从 [Releases](../../releases) 下载对应版本的 jar，放进 `.minecraft/mods/` 即可。
 
@@ -76,7 +77,7 @@
 
 ## 从源码构建
 
-需要 JDK 21（1.21.1）和 JDK 25（26.3）。
+需要 JDK 21（1.21.1）和 JDK 25（26.3 / 26.4）。
 
 ```bash
 # 全部构建
@@ -85,7 +86,14 @@
 # 只构建某个版本
 ./gradlew :fabric-1.21.1:build
 ./gradlew :neoforge-26.3:build
+./gradlew :fabric-26.4:build
+./gradlew :neoforge-26.4:build
 ```
+
+> ⚠ 26.4 的 Fabric 模块单独使用 Loom 1.19.7，并把 Gradle wrapper 提到 9.8.1。
+> 原因：26.4 的版本 json 里 LWJGL 用了 `3.4.3-mojang-2.15.0` 这类带后缀的版本号，
+> Loom 1.18.4 解析时抛 `NumberFormatException: For input string: "3-mojang"`。
+> 具体坐标见 `gradle.properties` 的 `loom264_version` 与注释。
 
 产物在各模块的 `build/libs/` 下。
 
@@ -97,6 +105,8 @@ fabric-1.21.1/    适配层：Fabric + 1.21.1
 neoforge-1.21.1/  适配层：NeoForge + 1.21.1
 fabric-26.3/      适配层：Fabric + 26.3
 neoforge-26.3/    适配层：NeoForge + 26.3
+fabric-26.4/      适配层：Fabric + 26.4
+neoforge-26.4/    适配层：NeoForge + 26.4
 tools/            打包与校验脚本
 ```
 
