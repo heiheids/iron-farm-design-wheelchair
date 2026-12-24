@@ -308,6 +308,9 @@ public final class IronFarmClientState {
 
     public void tick(Minecraft mc) {
         if (!settings.isActive()) {
+            // 关闭总开关后不保留上一轮扫描结果，避免状态页或其他入口继续看到
+            // 看起来仍在工作的村民/铁傀儡数据。
+            clear();
             return;
         }
         ClientLevel level = mc.level;

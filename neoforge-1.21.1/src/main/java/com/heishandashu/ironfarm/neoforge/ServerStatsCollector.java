@@ -55,6 +55,9 @@ public final class ServerStatsCollector {
     }
 
     private void onEntityLoad(EntityJoinLevelEvent event) {
+        if (!IronFarmClientState.get().settings().isActive()) {
+            return;
+        }
         Entity entity = event.getEntity();
         if (!(event.getLevel() instanceof ServerLevel level)) {
             return;

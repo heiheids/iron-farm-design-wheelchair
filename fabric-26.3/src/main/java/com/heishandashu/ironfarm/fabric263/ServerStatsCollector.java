@@ -49,6 +49,9 @@ public final class ServerStatsCollector {
     }
 
     private void onEntityLoad(Entity entity, ServerLevel level) {
+        if (!IronFarmClientState.get().settings().isActive()) {
+            return;
+        }
         if (!(entity instanceof IronGolem)) {
             return;
         }

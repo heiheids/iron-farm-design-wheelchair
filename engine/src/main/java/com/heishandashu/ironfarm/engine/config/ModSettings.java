@@ -7,8 +7,8 @@ package com.heishandashu.ironfarm.engine.config;
  * 界面在后面的阶段做。之所以先做模型，是因为渲染层、判定层、统计层都要读它，
  * 先把契约钉死，界面接上来的时候不需要再改引擎。</p>
  *
- * <p>开关全部默认开启 —— 玩家的第一印象应该是"能看见"，
- * 而不是"打开了却什么都没有"。</p>
+ * <p>所有功能开关默认关闭 —— 模组加载后不主动打扰玩家；
+ * 只有玩家在设置里主动开启功能时才开始工作和显示。</p>
  *
  * <p>落盘格式见 {@link SettingsCodec}：手写的 key=value，
  * 不引任何配置库。这样子模块只需要一个文件读写，也便于玩家手改。</p>
@@ -32,7 +32,7 @@ public final class ModSettings {
      *
      * <p>等价于「把这个模组卸载掉」。</p>
      */
-    public boolean masterEnabled = true;
+    public boolean masterEnabled = false;
 
     /**
      * 右键村民打开信息页。
@@ -42,16 +42,16 @@ public final class ModSettings {
      * <p>⚠ 与主开关的区别：主开关关掉是「模组完全不工作」；
      * 这个开关只关掉右键交互，其他功能（图标、统计、漏斗销毁）照常。</p>
      */
-    public boolean rightClickVillagerEnabled = true;
+    public boolean rightClickVillagerEnabled = false;
 
     /** 二、村民头顶信息显示开关（三个图标）。 */
-    public boolean villagerOverlayEnabled = true;
+    public boolean villagerOverlayEnabled = false;
 
     /** 三、彩色线条指示村民绑定的床。 */
-    public boolean bedLinesEnabled = true;
+    public boolean bedLinesEnabled = false;
 
     /** 四、矩形框显示铁傀儡可刷范围。 */
-    public boolean spawnBoxEnabled = true;
+    public boolean spawnBoxEnabled = false;
 
     /**
      * 五、彩色线条指示怪物正在恐吓哪些村民。
@@ -62,10 +62,10 @@ public final class ModSettings {
      * <p>距离不够生效的线画成虚线 —— 数据由
      * {@link com.heishandashu.ironfarm.engine.panic.PanicLink#blockedByDistance()} 提供。</p>
      */
-    public boolean panicLinesEnabled = true;
+    public boolean panicLinesEnabled = false;
 
     /** 六、显示村民检测铁傀儡的矩形范围（±16 立方体）。 */
-    public boolean golemDetectBoxEnabled = true;
+    public boolean golemDetectBoxEnabled = false;
 
     // ==================================================================
     // 渲染相关（需求未指定，取保守值）
@@ -84,7 +84,7 @@ public final class ModSettings {
     public String requiredItemId = "minecraft:iron_ingot";
 
     /** 图标是否随距离缩小（远处小一点，避免糊在一起）。 */
-    public boolean scaleByDistance = true;
+    public boolean scaleByDistance = false;
 
     // ==================================================================
     // 语言
@@ -105,12 +105,12 @@ public final class ModSettings {
     /**
      * 严格模式：只有已登记的生物才算恐吓源。
      *
-     * <p>默认开启，否则一只路过的无关怪物就会在界面上画出噪点。</p>
+     * <p>默认关闭；玩家主动启用相关功能后，可再打开它来减少无关怪物噪点。</p>
      */
-    public boolean scaryMobStrictMode = true;
+    public boolean scaryMobStrictMode = false;
 
     /** 是否把判定结果写进统计。关掉后统计页只累计刷出数，不记失败原因。 */
-    public boolean statsRecordFailures = true;
+    public boolean statsRecordFailures = false;
 
     /**
      * 白色羊毛漏斗销毁：漏斗输出方向指向白色羊毛时，清空其内容并统计。
@@ -125,7 +125,7 @@ public final class ModSettings {
      * <p>本机跑不起客户端，无法确认"图标画了没有"。打开后每 10 秒打一行
      * 扫描/筛选/渲染三层的数据，一眼看出问题在哪一层。</p>
      */
-    public boolean debugLog = true;   // 0.15.0 临时默认开：头顶图标还没验证成功，先让日志说话
+    public boolean debugLog = false;
 
     /** 是否在聊天栏提示刷出（默认关闭，避免刷屏）。 */
     public boolean chatNotifyOnSpawn = false;

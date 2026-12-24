@@ -49,6 +49,10 @@ public final class ServerStatsCollector {
     }
 
     private void onEntityLoad(Entity entity, ServerLevel level) {
+        // 总开关关闭时，统计也必须完全停止；事件仍注册着，但不能再写入统计数据。
+        if (!IronFarmClientState.get().settings().isActive()) {
+            return;
+        }
         if (!(entity instanceof IronGolem)) {
             return;
         }

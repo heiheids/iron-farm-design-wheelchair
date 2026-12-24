@@ -49,6 +49,9 @@ public final class ServerStatsCollector {
     }
 
     private void onEntityLoad(net.neoforged.neoforge.event.entity.EntityJoinLevelEvent event) {
+        if (!IronFarmClientState.get().settings().isActive()) {
+            return;
+        }
         Entity entity = event.getEntity();
         if (!(event.getLevel() instanceof ServerLevel level)) {
             return;

@@ -316,6 +316,8 @@ public final class IronFarmClientState {
 
     public void tick(Minecraft mc) {
         if (!settings.isActive()) {
+            // 总开关关闭后清掉上一轮缓存，避免状态页继续显示旧的运行数据。
+            clear();
             return;
         }
         ClientLevel level = mc.level;

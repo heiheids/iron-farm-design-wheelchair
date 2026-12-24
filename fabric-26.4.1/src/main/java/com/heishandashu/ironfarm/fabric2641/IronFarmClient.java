@@ -92,7 +92,8 @@ public final class IronFarmClient implements ClientModInitializer {
                 IronFarmClientState.get().tickHopperOnServer(server);
                 return;
             }
-            if (!IronFarmClientState.get().settings().woolHopperEnabled) {
+            if (!IronFarmClientState.get().settings().isActive()
+                    || !IronFarmClientState.get().settings().woolHopperEnabled) {
                 return;
             }
             // 每 tick 投递一次；ServerLevel 内部的节流会挡住多余的开销。
